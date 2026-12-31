@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="control_desc">妳好AI 操控手机：开启后 AI 可按你的指令打开应用、点按、滑动、输入文字。执行时有悬浮窗显示进度，可随时停止；支付、删除、发送等敏感操作会先让你确认。</string>
+</resources>
